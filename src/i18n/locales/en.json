@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "SmartStop",
+    "tagline": "Smart Stop Request"
+  },
+  "station": {
+    "gps": "GPS Active",
+    "arriving": "Arriving in the next 15 minutes",
+    "notArriving": "Not arriving in next 15 min"
+  },
+  "line": {
+    "min_one": "{{count}} min",
+    "min_other": "{{count}} min",
+    "arrivesIn_one": "Arrives in {{count}} min",
+    "arrivesIn_other": "Arrives in {{count}} min",
+    "city": "City Line",
+    "intercity": "Intercity"
+  },
+  "destination": {
+    "title": "Select Destination",
+    "subtitle": "Where are you heading?",
+    "continue": "Continue"
+  },
+  "payment": {
+    "title": "Payment Method",
+    "subtitle": "How would you like to pay?",
+    "ravkav": "Rav-Kav",
+    "qr": "QR Code",
+    "credit": "Credit Card",
+    "wallet": "Digital Wallet",
+    "confirm": "Confirm Payment"
+  },
+  "confirm": {
+    "title": "Stop request sent!",
+    "subtitle": "The driver will stop automatically",
+    "ticket": "Ticket Details",
+    "line": "Line",
+    "station": "Station",
+    "destination": "Destination",
+    "payment": "Payment",
+    "price": "Price",
+    "arriving": "Arriving in",
+    "cancel": "Cancel request",
+    "cancelConfirm": "Are you sure you want to cancel the stop request?",
+    "missed": "You missed the bus",
+    "refund": "A refund will be issued within 3-5 business days",
+    "cityLine": "City Line",
+    "receipt": "View Receipt"
+  },
+  "lang": {
+    "he": "עב",
+    "en": "EN",
+    "ar": "عر"
+  },
+  "receipt": {
+    "title": "Official Receipt",
+    "home": "Return to Home"
+  },
+  "back": "Back",
+  "qr": {
+    "scanning": "Scanning...",
+    "verified": "Verified!"
+  }
+}

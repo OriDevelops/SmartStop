@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "SmartStop",
+    "tagline": "בקשת עצירה חכמה"
+  },
+  "station": {
+    "gps": "מיקום פעיל",
+    "arriving": "מגיעים ב-15 דקות הקרובות",
+    "notArriving": "לא מגיע ב-15 דקות הקרובות"
+  },
+  "line": {
+    "min_one": "{{count}} דקה",
+    "min_other": "{{count}} דקות",
+    "arrivesIn_one": "מגיע בעוד {{count}} דקה",
+    "arrivesIn_other": "מגיע בעוד {{count}} דקות",
+    "city": "קו עירוני",
+    "intercity": "בין-עירוני"
+  },
+  "destination": {
+    "title": "בחר יעד",
+    "subtitle": "לאן אתה נוסע?",
+    "continue": "המשך"
+  },
+  "payment": {
+    "title": "אמצעי תשלום",
+    "subtitle": "כיצד תשלם?",
+    "ravkav": "רב-קו",
+    "qr": "קוד QR",
+    "credit": "כרטיס אשראי",
+    "wallet": "ארנק דיגיטלי",
+    "confirm": "אשר תשלום"
+  },
+  "confirm": {
+    "title": "בקשת עצירה נשלחה!",
+    "subtitle": "הנהג יעצור אוטומטית",
+    "ticket": "פרטי כרטיס",
+    "line": "קו",
+    "station": "תחנה",
+    "destination": "יעד",
+    "payment": "תשלום",
+    "price": "מחיר",
+    "arriving": "הגעה בעוד",
+    "cancel": "בטל בקשה",
+    "cancelConfirm": "האם אתה בטוח שברצונך לבטל את בקשת העצירה?",
+    "missed": "פספסת את האוטובוס",
+    "refund": "החזר כספי יבוצע תוך 3-5 ימי עסקים",
+    "cityLine": "קו עירוני",
+    "receipt": "הצג קבלה"
+  },
+  "lang": {
+    "he": "עב",
+    "en": "EN",
+    "ar": "عر"
+  },
+  "receipt": {
+    "title": "קבלה רשמית",
+    "home": "חזרה למסך הבית"
+  },
+  "back": "חזור",
+  "qr": {
+    "scanning": "סורק...",
+    "verified": "אומת בהצלחה!"
+  }
+}

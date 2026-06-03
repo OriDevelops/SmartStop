@@ -1,0 +1,64 @@
+{
+  "app": {
+    "name": "SmartStop",
+    "tagline": "طلب التوقف الذكي"
+  },
+  "station": {
+    "gps": "GPS نشط",
+    "arriving": "الوصول خلال 15 دقيقة القادمة",
+    "notArriving": "لا يصل خلال 15 دقيقة"
+  },
+  "line": {
+    "min_one": "{{count}} دقيقة",
+    "min_other": "{{count}} دقائق",
+    "arrivesIn_one": "يصل خلال {{count}} دقيقة",
+    "arrivesIn_other": "يصل خلال {{count}} دقيقة",
+    "city": "خط حضري",
+    "intercity": "بين مدن"
+  },
+  "destination": {
+    "title": "اختر الوجهة",
+    "subtitle": "إلى أين أنت ذاهب؟",
+    "continue": "متابعة"
+  },
+  "payment": {
+    "title": "طريقة الدفع",
+    "subtitle": "كيف تريد الدفع؟",
+    "ravkav": "راف-كاف",
+    "qr": "رمز QR",
+    "credit": "بطاقة ائتمان",
+    "wallet": "محفظة رقمية",
+    "confirm": "تأكيد الدفع"
+  },
+  "confirm": {
+    "title": "!تم إرسال طلب التوقف",
+    "subtitle": "سيتوقف السائق تلقائياً",
+    "ticket": "تفاصيل التذكرة",
+    "line": "الخط",
+    "station": "المحطة",
+    "destination": "الوجهة",
+    "payment": "الدفع",
+    "price": "السعر",
+    "arriving": "الوصول خلال",
+    "cancel": "إلغاء الطلب",
+    "cancelConfirm": "هل أنت متأكد أنك تريد إلغاء طلب التوقف؟",
+    "missed": "فاتك الحافلة",
+    "refund": "سيتم استرداد المبلغ خلال 3-5 أيام عمل",
+    "cityLine": "خط حضري",
+    "receipt": "عرض الإيصال"
+  },
+  "lang": {
+    "he": "עב",
+    "en": "EN",
+    "ar": "عر"
+  },
+  "receipt": {
+    "title": "إيصال رسمي",
+    "home": "العودة إلى الشاشة الرئيسية"
+  },
+  "back": "رجوع",
+  "qr": {
+    "scanning": "جارٍ المسح...",
+    "verified": "!تم التحقق"
+  }
+}
