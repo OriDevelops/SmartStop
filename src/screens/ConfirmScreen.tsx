@@ -335,14 +335,3 @@ export function ConfirmScreen({ line, destination, paymentMethod, onCancel, onHo
     </motion.div>
   )
 }
-
-function TicketRow({ label, value, highlight }: { label: string; value: string; highlight?: boolean }) {
-  return (
-    <div className="flex items-center justify-between gap-3">
-      <span className="text-gray-500 text-sm">{label}</span>
-      <span className={`font-semibold text-sm text-end ${highlight ? 'text-transit-green text-base font-black' : 'text-navy'}`}>
-        {value}
-      </span>
-    </div>
-  )
-}
